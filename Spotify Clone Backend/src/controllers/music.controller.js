@@ -35,7 +35,6 @@ async function createMusic(req,res) {
     })
 }
 
-
 async function createAlbum(req,res) {
 
     // Auth logic is sent to middleware from here to avoid repetation in code.
